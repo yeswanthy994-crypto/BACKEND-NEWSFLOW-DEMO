@@ -1,0 +1,7 @@
+coreservices/target/
+gateway/venv/
+gateway/__pycache__/
+gateway/controllers/__pycache__/
+gateway/models/__pycache__/
+.env
+*.pyc
